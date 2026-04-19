@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spotify</title>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li class="brand"><img src="logoo.png" alt="Spotify" />Spotify</li>
+        <li>Home</li>
+        <li>About</li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="songList">
+        <h1>Bast of NCS - No Copyright Sounds</h1>
+        <div class="songItemContainer">
+          <div class="songItem">
+            <img src="Covers/cover1.jpg" alt="1" />
+            <span class="songName">Alone Night</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="0"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+          <div class="songItem">
+            <img src="Covers/cover2.jpg" alt="1" />
+            <span class="songName">LAST NIGHT VIBS</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="1"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+          <div class="songItem">
+            <img src="Covers/cover3.jpg" alt="1" />
+            <span class="songName">SIYARA TU</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="2"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+          <div class="songItem">
+            <img src="Covers/cover4.jpg" alt="1" />
+            <span class="songName">Need You</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="3"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+          <div class="songItem">
+            <img src="Covers/cover5.jpg" alt="1" />
+            <span class="songName">Pal Pal Jeena</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="4"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+          <div class="songItem">
+            <img src="Covers/cover6.jpg" alt="1" />
+            <span class="songName">Mahi Va</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="5"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+          <div class="songItem">
+            <img src="Covers/cover7.jpg" alt="1" />
+            <span class="songName">Jhoom Jhoom</span>
+            <span class="songListplay"
+              ><span class="timesStep"
+                >05:35<i
+                  id="6"
+                  class="fas songItemPlay fa-2x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+      </div>
+      <div class="songBanner"></div>
+    </div>
+
+    <div class="bottom" id="bottomPlay">
+      <input
+        type="range"
+        class="range"
+        id="myProgressBar"
+        min="0"
+        value="0"
+        max="100"
+      />
+
+      <div class="icons">
+        <!-- Fontawesom Icon -->
+        <i class="fas fa-3x fa-step-backward" id="previous"></i>
+        <i class="fas fa-3x fa-play-circle" id="masterPlay"></i>
+        <i class="fa-solid fa-3x fa-forward-step" id="next"></i>
+      </div>
+      <div class="songInfo">
+        <img src="playing.gif" width="42px" alt="" id="gif" /><span
+          id="masterSongName"
+          >Alone Night</span
+        >
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+  <script
+    src="https://kit.fontawesome.com/293fb1ea55.js"
+    crossorigin="anonymous"
+  ></script>
+</html>
